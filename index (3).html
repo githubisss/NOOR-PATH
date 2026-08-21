@@ -1,0 +1,1437 @@
+<!doctype html>
+<html lang="en" class="h-full">
+ <head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260821-05-d0038b4","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/50d846425a1e5082.telemetry_sdk.js" integrity="sha512-Otbex+ztlVbcEGql0rXGd/3E3ee/hqAntg6DeuUEMG6pIPbXGOSvZbFZVzknAXi1tH/itQ+ijEhOTr2aWj6CXg=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NoorPath - Explore the wisdom of the Prophets and powerful Duas from Quran and Hadith">
+  <title>NoorPath - Islamic Education</title>
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <script src="/_sdk/176239d78dc337f0.element_sdk.js" integrity="sha512-QC7TZpezTofrkWmJhkdnKO24kgkRY/EHV5cad+uwo8N4ozX9ri23FZJi6dkIeKf6YH+zcqWLm9sdXZ0HWhu7eg=="></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&amp;family=Outfit:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            emerald: {
+              primary: '#a8d5ba',
+              dark: '#7ec8a3',
+              light: '#c8e6c9'
+            },
+            gold: '#ffe8a8',
+            'gold-light': '#fff4cc',
+            beige: '#fffbf0',
+            'beige-dark': '#fff3e0',
+            'pastel-blue': '#b3d9f2',
+            'pastel-pink': '#f5c6d9',
+            'pastel-purple': '#d9c6f5',
+            'pastel-peach': '#ffd4b3'
+          },
+          fontFamily: {
+            arabic: ['Amiri', 'serif'],
+            body: ['Outfit', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    * { font-family: 'Outfit', sans-serif; }
+    .font-arabic { font-family: 'Amiri', serif; }
+    
+    /* Islamic geometric pattern */
+    .islamic-pattern {
+      background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23a8d5ba' fill-opacity='0.08'%3E%3Cpath d='M30 0L60 30L30 60L0 30L30 0zm0 10L10 30l20 20 20-20-20-20z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+    
+    .islamic-border {
+      background: linear-gradient(90deg, transparent, #ffe8a8, transparent);
+      height: 2px;
+    }
+    
+    /* Reading progress bar */
+    #reading-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 3px;
+      background: linear-gradient(90deg, #a8d5ba, #ffe8a8);
+      z-index: 9999;
+      transition: width 0.1s ease;
+    }
+    
+    /* Smooth scrolling */
+    html { scroll-behavior: smooth; }
+    
+    /* Card hover effects */
+    .card-hover {
+      transition: all 0.3s ease;
+    }
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(168, 213, 186, 0.15);
+    }
+    
+    /* Dark mode styles */
+    .dark {
+      --bg-primary: #1a1a2e;
+      --bg-secondary: #16213e;
+      --text-primary: #eaeaea;
+      --text-secondary: #b8b8b8;
+    }
+    
+    .dark body { background-color: var(--bg-primary); color: var(--text-primary); }
+    .dark .bg-white { background-color: var(--bg-secondary) !important; }
+    .dark .bg-beige { background-color: var(--bg-primary) !important; }
+    .dark .bg-beige-dark { background-color: #1f1f3a !important; }
+    .dark .text-gray-800 { color: var(--text-primary) !important; }
+    .dark .text-gray-600 { color: var(--text-secondary) !important; }
+    .dark .text-gray-700 { color: var(--text-secondary) !important; }
+    .dark .border-gray-200 { border-color: #2a2a4a !important; }
+    .dark .border-gray-100 { border-color: #2a2a4a !important; }
+    
+    /* Arabic text styling */
+    .arabic-text {
+      font-size: 1.5rem;
+      line-height: 2.5;
+      direction: rtl;
+      text-align: right;
+    }
+    
+    /* Animations */
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .animate-fade-in-up {
+      animation: fadeInUp 0.6s ease forwards;
+    }
+    
+    .animation-delay-100 { animation-delay: 0.1s; }
+    .animation-delay-200 { animation-delay: 0.2s; }
+    .animation-delay-300 { animation-delay: 0.3s; }
+    .animation-delay-400 { animation-delay: 0.4s; }
+    
+    /* Star decoration */
+    .star-decoration::before {
+      content: '✦';
+      color: #ffe8a8;
+      margin-right: 8px;
+    }
+    .star-decoration::after {
+      content: '✦';
+      color: #ffe8a8;
+      margin-left: 8px;
+    }
+    
+    /* Scrollbar styling */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #f8f6f1; }
+    ::-webkit-scrollbar-thumb { background: #0f766e; border-radius: 4px; }
+    .dark ::-webkit-scrollbar-track { background: #1a1a2e; }
+  </style>
+  <style>body { box-sizing: border-box; }</style>
+  <script src="/_sdk/b3bf9e8ac58e6ad6.data_sdk.js" type="text/javascript" integrity="sha512-otc1u9NYq9Ms5Jt//7vmhrrqR5CLPr8Jdgs6741gqniClfLMcfmC+jK/cKuQdhLv6G0esJ/FzaMS9tv0T/vj/Q=="></script>
+ </head>
+ <body class="h-full bg-beige overflow-auto">
+  <div id="reading-progress"></div>
+  <div id="app" class="min-h-full">
+   <!-- Navigation -->
+   <nav id="navbar" class="sticky top-0 z-50 bg-white/95 backdrop-blur-sm shadow-sm border-b border-gray-100">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="flex items-center justify-between h-16">
+      <!-- Logo --> <a href="#" onclick="navigateTo('home')" class="flex items-center gap-2 cursor-pointer">
+       <div class="w-10 h-10 bg-gradient-to-br from-emerald-primary to-emerald-dark rounded-lg flex items-center justify-center">
+        <svg viewbox="0 0 24 24" class="w-6 h-6 text-white" fill="currentColor">
+         <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+        </svg>
+       </div><span id="site-name" class="text-xl font-bold text-emerald-primary font-arabic">NoorPath</span> </a> <!-- Desktop Navigation -->
+      <div class="hidden md:flex items-center gap-8">
+       <a href="#" onclick="navigateTo('home')" class="nav-link text-gray-700 hover:text-emerald-primary font-medium transition-colors">Home</a> <a href="#" onclick="navigateTo('prophets')" class="nav-link text-gray-700 hover:text-emerald-primary font-medium transition-colors">Prophets</a> <a href="#" onclick="navigateTo('duas')" class="nav-link text-gray-700 hover:text-emerald-primary font-medium transition-colors">Duas</a> <a href="#" onclick="navigateTo('articles')" class="nav-link text-gray-700 hover:text-emerald-primary font-medium transition-colors">Articles</a> <a href="#" onclick="navigateTo('about')" class="nav-link text-gray-700 hover:text-emerald-primary font-medium transition-colors">About</a>
+      </div><!-- Right side icons -->
+      <div class="flex items-center gap-3">
+       <button onclick="toggleSearch()" class="p-2 text-gray-600 hover:text-emerald-primary hover:bg-emerald-primary/10 rounded-lg transition-all"> <i data-lucide="search" class="w-5 h-5"></i> </button> <button onclick="toggleDarkMode()" class="p-2 text-gray-600 hover:text-emerald-primary hover:bg-emerald-primary/10 rounded-lg transition-all"> <i data-lucide="moon" id="dark-mode-icon" class="w-5 h-5"></i> </button> <button onclick="toggleMobileMenu()" class="md:hidden p-2 text-gray-600 hover:text-emerald-primary rounded-lg"> <i data-lucide="menu" class="w-6 h-6"></i> </button>
+      </div>
+     </div>
+    </div><!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+     <div class="px-4 py-4 space-y-3">
+      <a href="#" onclick="navigateTo('home'); toggleMobileMenu()" class="block py-2 px-4 text-gray-700 hover:bg-emerald-primary/10 hover:text-emerald-primary rounded-lg transition-all">Home</a> <a href="#" onclick="navigateTo('prophets'); toggleMobileMenu()" class="block py-2 px-4 text-gray-700 hover:bg-emerald-primary/10 hover:text-emerald-primary rounded-lg transition-all">Prophets</a> <a href="#" onclick="navigateTo('duas'); toggleMobileMenu()" class="block py-2 px-4 text-gray-700 hover:bg-emerald-primary/10 hover:text-emerald-primary rounded-lg transition-all">Duas</a> <a href="#" onclick="navigateTo('articles'); toggleMobileMenu()" class="block py-2 px-4 text-gray-700 hover:bg-emerald-primary/10 hover:text-emerald-primary rounded-lg transition-all">Articles</a> <a href="#" onclick="navigateTo('about'); toggleMobileMenu()" class="block py-2 px-4 text-gray-700 hover:bg-emerald-primary/10 hover:text-emerald-primary rounded-lg transition-all">About</a>
+     </div>
+    </div>
+   </nav><!-- Search Overlay -->
+   <div id="search-overlay" class="hidden fixed inset-0 bg-black/50 z-50 flex items-start justify-center pt-20">
+    <div class="bg-white rounded-2xl shadow-2xl w-full max-w-2xl mx-4 overflow-hidden animate-fade-in-up">
+     <div class="p-4 border-b border-gray-100">
+      <div class="flex items-center gap-3">
+       <i data-lucide="search" class="w-5 h-5 text-gray-400"></i> <input type="text" id="search-input" placeholder="Search prophets, duas, or topics..." class="flex-1 text-lg outline-none bg-transparent" oninput="handleSearch(this.value)"> <button onclick="toggleSearch()" class="p-2 hover:bg-gray-100 rounded-lg"> <i data-lucide="x" class="w-5 h-5 text-gray-500"></i> </button>
+      </div>
+     </div>
+     <div id="search-results" class="max-h-96 overflow-y-auto">
+      <div class="p-6 text-center text-gray-500">
+       <i data-lucide="book-open" class="w-12 h-12 mx-auto mb-3 text-gray-300"></i>
+       <p>Start typing to search...</p>
+      </div>
+     </div>
+    </div>
+   </div><!-- Main Content Area -->
+   <main id="main-content">
+    <!-- Home Page -->
+    <div id="page-home">
+     <!-- Hero Section -->
+     <section class="relative islamic-pattern py-20 lg:py-32 overflow-hidden">
+      <div class="absolute inset-0 bg-gradient-to-br from-emerald-primary/5 to-transparent"></div>
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
+       <div class="text-center max-w-3xl mx-auto">
+        <div class="inline-flex items-center gap-2 bg-gold/10 text-gold px-4 py-2 rounded-full text-sm font-medium mb-6 animate-fade-in-up">
+         <i data-lucide="sparkles" class="w-4 h-4"></i> <span>بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</span>
+        </div>
+        <h1 id="hero-title" class="text-4xl md:text-5xl lg:text-6xl font-bold text-gray-800 mb-6 font-arabic animate-fade-in-up animation-delay-100">Explore the Wisdom of Islam</h1>
+        <p id="hero-subtitle" class="text-lg md:text-xl text-gray-600 mb-8 animate-fade-in-up animation-delay-200">Discover the inspiring stories of the Prophets and powerful Duas from the Quran and authentic Hadith</p>
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 animate-fade-in-up animation-delay-300">
+         <button onclick="navigateTo('prophets')" class="w-full sm:w-auto px-8 py-4 bg-emerald-primary hover:bg-emerald-dark text-white font-semibold rounded-xl shadow-lg shadow-emerald-primary/25 transition-all hover:scale-105"> <span class="flex items-center justify-center gap-2"> <i data-lucide="book-open" class="w-5 h-5"></i> Stories of Prophets </span> </button> <button onclick="navigateTo('duas')" class="w-full sm:w-auto px-8 py-4 bg-white hover:bg-beige text-emerald-primary font-semibold rounded-xl border-2 border-emerald-primary/20 transition-all hover:border-emerald-primary"> <span class="flex items-center justify-center gap-2"> <i data-lucide="heart" class="w-5 h-5"></i> Browse Duas </span> </button>
+        </div>
+       </div>
+      </div><!-- Decorative elements -->
+      <div class="absolute top-10 left-10 w-20 h-20 border-2 border-gold/20 rounded-full"></div>
+      <div class="absolute bottom-10 right-10 w-32 h-32 border-2 border-emerald-primary/10 rounded-full"></div>
+      <div class="absolute top-1/2 left-5 text-gold/20 text-6xl font-arabic">
+       ✦
+      </div>
+      <div class="absolute top-1/4 right-10 text-emerald-primary/20 text-4xl font-arabic">
+       ✦
+      </div>
+     </section><!-- Islamic Border -->
+     <div class="islamic-border"></div><!-- Featured Prophet Stories -->
+     <section class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-12">
+        <span class="text-gold font-medium text-sm tracking-wider uppercase">Stories of Faith</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-2 star-decoration font-arabic">Prophet Stories</h2>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Learn from the blessed lives of the Prophets (peace be upon them all)</p>
+       </div>
+       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Prophet Adam -->
+        <div onclick="viewProphet('adam')" class="card-hover bg-beige rounded-2xl overflow-hidden cursor-pointer group">
+         <div class="h-48 bg-gradient-to-br from-emerald-primary to-emerald-dark flex items-center justify-center relative overflow-hidden">
+          <div class="absolute inset-0 islamic-pattern opacity-30"></div>
+          <div class="text-center relative z-10">
+           <div class="w-20 h-20 mx-auto bg-white/20 rounded-full flex items-center justify-center mb-2">
+            <i data-lucide="user" class="w-10 h-10 text-white"></i>
+           </div><span class="text-white/80 text-sm">عليه السلام</span>
+          </div>
+         </div>
+         <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-800 mb-2 group-hover:text-emerald-primary transition-colors">Prophet Adam (AS)</h3>
+          <p class="text-gray-600 text-sm mb-4">The first human and prophet, created by Allah from clay. Father of humanity.</p>
+          <div class="flex items-center text-emerald-primary font-medium text-sm">
+           <span>Read Story</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+         </div>
+        </div><!-- Prophet Nuh -->
+        <div onclick="viewProphet('nuh')" class="card-hover bg-beige rounded-2xl overflow-hidden cursor-pointer group">
+         <div class="h-48 bg-gradient-to-br from-blue-600 to-blue-800 flex items-center justify-center relative overflow-hidden">
+          <div class="absolute inset-0 islamic-pattern opacity-30"></div>
+          <div class="text-center relative z-10">
+           <div class="w-20 h-20 mx-auto bg-white/20 rounded-full flex items-center justify-center mb-2">
+            <i data-lucide="anchor" class="w-10 h-10 text-white"></i>
+           </div><span class="text-white/80 text-sm">عليه السلام</span>
+          </div>
+         </div>
+         <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-800 mb-2 group-hover:text-emerald-primary transition-colors">Prophet Nuh (AS)</h3>
+          <p class="text-gray-600 text-sm mb-4">The prophet who built the Ark and saved the believers from the great flood.</p>
+          <div class="flex items-center text-emerald-primary font-medium text-sm">
+           <span>Read Story</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+         </div>
+        </div><!-- Prophet Ibrahim -->
+        <div onclick="viewProphet('ibrahim')" class="card-hover bg-beige rounded-2xl overflow-hidden cursor-pointer group">
+         <div class="h-48 bg-gradient-to-br from-amber-600 to-amber-800 flex items-center justify-center relative overflow-hidden">
+          <div class="absolute inset-0 islamic-pattern opacity-30"></div>
+          <div class="text-center relative z-10">
+           <div class="w-20 h-20 mx-auto bg-white/20 rounded-full flex items-center justify-center mb-2">
+            <i data-lucide="flame" class="w-10 h-10 text-white"></i>
+           </div><span class="text-white/80 text-sm">عليه السلام</span>
+          </div>
+         </div>
+         <div class="p-6">
+          <h3 class="text-xl font-bold text-gray-800 mb-2 group-hover:text-emerald-primary transition-colors">Prophet Ibrahim (AS)</h3>
+          <p class="text-gray-600 text-sm mb-4">The friend of Allah, who was tested with fire and emerged victorious.</p>
+          <div class="flex items-center text-emerald-primary font-medium text-sm">
+           <span>Read Story</span> <i data-lucide="arrow-right" class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"></i>
+          </div>
+         </div>
+        </div>
+       </div>
+       <div class="text-center mt-10">
+        <button onclick="navigateTo('prophets')" class="inline-flex items-center gap-2 px-6 py-3 bg-emerald-primary/10 hover:bg-emerald-primary/20 text-emerald-primary font-semibold rounded-xl transition-all"> View All Prophet Stories <i data-lucide="arrow-right" class="w-5 h-5"></i> </button>
+       </div>
+      </div>
+     </section><!-- Popular Duas -->
+     <section class="py-16 lg:py-24 bg-beige islamic-pattern">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-12">
+        <span class="text-gold font-medium text-sm tracking-wider uppercase">Supplications</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-2 star-decoration font-arabic">Popular Duas</h2>
+        <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Connect with Allah through these powerful supplications</p>
+       </div>
+       <div class="grid md:grid-cols-2 gap-6">
+        <!-- Dua for Forgiveness -->
+        <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100">
+         <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 bg-emerald-primary/10 rounded-xl flex items-center justify-center">
+           <i data-lucide="heart-handshake" class="w-6 h-6 text-emerald-primary"></i>
+          </div><button onclick="toggleBookmark(this, 'dua-forgiveness')" class="bookmark-btn p-2 hover:bg-gray-100 rounded-lg transition-all"> <i data-lucide="bookmark" class="w-5 h-5 text-gray-400"></i> </button>
+         </div>
+         <h3 class="text-lg font-bold text-gray-800 mb-2">Dua for Forgiveness</h3>
+         <p class="arabic-text text-emerald-dark mb-3 font-arabic">رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ</p>
+         <p class="text-gray-500 text-sm italic mb-2">Rabbi-ghfir li wa tub 'alayya innaka anta at-tawwab ar-raheem</p>
+         <p class="text-gray-600 text-sm mb-4">"My Lord, forgive me and accept my repentance. Indeed, You are the Accepting of repentance, the Merciful."</p><button onclick="viewDua('forgiveness')" class="text-emerald-primary font-medium text-sm hover:underline">Learn more →</button>
+        </div><!-- Dua for Guidance -->
+        <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100">
+         <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 bg-gold/10 rounded-xl flex items-center justify-center">
+           <i data-lucide="compass" class="w-6 h-6 text-gold"></i>
+          </div><button onclick="toggleBookmark(this, 'dua-guidance')" class="bookmark-btn p-2 hover:bg-gray-100 rounded-lg transition-all"> <i data-lucide="bookmark" class="w-5 h-5 text-gray-400"></i> </button>
+         </div>
+         <h3 class="text-lg font-bold text-gray-800 mb-2">Dua for Guidance</h3>
+         <p class="arabic-text text-emerald-dark mb-3 font-arabic">اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ</p>
+         <p class="text-gray-500 text-sm italic mb-2">Ihdina as-sirat al-mustaqeem</p>
+         <p class="text-gray-600 text-sm mb-4">"Guide us to the straight path." (Surah Al-Fatiha 1:6)</p><button onclick="viewDua('guidance')" class="text-emerald-primary font-medium text-sm hover:underline">Learn more →</button>
+        </div><!-- Dua for Anxiety -->
+        <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100">
+         <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 bg-blue-500/10 rounded-xl flex items-center justify-center">
+           <i data-lucide="cloud" class="w-6 h-6 text-blue-500"></i>
+          </div><button onclick="toggleBookmark(this, 'dua-anxiety')" class="bookmark-btn p-2 hover:bg-gray-100 rounded-lg transition-all"> <i data-lucide="bookmark" class="w-5 h-5 text-gray-400"></i> </button>
+         </div>
+         <h3 class="text-lg font-bold text-gray-800 mb-2">Dua for Anxiety</h3>
+         <p class="arabic-text text-emerald-dark mb-3 font-arabic">اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ</p>
+         <p class="text-gray-500 text-sm italic mb-2">Allahumma inni a'udhu bika min al-hammi wal-hazan</p>
+         <p class="text-gray-600 text-sm mb-4">"O Allah, I seek refuge in You from worry and grief."</p><button onclick="viewDua('anxiety')" class="text-emerald-primary font-medium text-sm hover:underline">Learn more →</button>
+        </div><!-- Dua Before Sleeping -->
+        <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100">
+         <div class="flex items-start justify-between mb-4">
+          <div class="w-12 h-12 bg-purple-500/10 rounded-xl flex items-center justify-center">
+           <i data-lucide="moon" class="w-6 h-6 text-purple-500"></i>
+          </div><button onclick="toggleBookmark(this, 'dua-sleep')" class="bookmark-btn p-2 hover:bg-gray-100 rounded-lg transition-all"> <i data-lucide="bookmark" class="w-5 h-5 text-gray-400"></i> </button>
+         </div>
+         <h3 class="text-lg font-bold text-gray-800 mb-2">Dua Before Sleeping</h3>
+         <p class="arabic-text text-emerald-dark mb-3 font-arabic">بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا</p>
+         <p class="text-gray-500 text-sm italic mb-2">Bismika Allahumma amutu wa ahya</p>
+         <p class="text-gray-600 text-sm mb-4">"In Your name, O Allah, I die and I live." (Sahih Bukhari)</p><button onclick="viewDua('sleep')" class="text-emerald-primary font-medium text-sm hover:underline">Learn more →</button>
+        </div>
+       </div>
+       <div class="text-center mt-10">
+        <button onclick="navigateTo('duas')" class="inline-flex items-center gap-2 px-6 py-3 bg-white hover:bg-beige-dark text-emerald-primary font-semibold rounded-xl border border-emerald-primary/20 transition-all"> View All Duas <i data-lucide="arrow-right" class="w-5 h-5"></i> </button>
+       </div>
+      </div>
+     </section><!-- Islamic Reminders -->
+     <section class="py-16 lg:py-24 bg-white">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-12">
+        <span class="text-gold font-medium text-sm tracking-wider uppercase">Daily Wisdom</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-2 star-decoration font-arabic">Islamic Reminders</h2>
+       </div>
+       <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-gradient-to-br from-emerald-primary to-emerald-dark rounded-2xl p-8 text-white relative overflow-hidden">
+         <div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div><i data-lucide="book" class="w-10 h-10 mb-4 opacity-80"></i>
+         <h3 class="text-xl font-bold mb-3">Read Quran Daily</h3>
+         <p class="text-white/80 text-sm">"The best of you are those who learn the Quran and teach it." - Prophet Muhammad ﷺ</p>
+        </div>
+        <div class="bg-gradient-to-br from-gold to-amber-600 rounded-2xl p-8 text-white relative overflow-hidden">
+         <div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div><i data-lucide="users" class="w-10 h-10 mb-4 opacity-80"></i>
+         <h3 class="text-xl font-bold mb-3">Good Character</h3>
+         <p class="text-white/80 text-sm">"The most beloved to me and closest to me on the Day of Judgment are those with the best character." - Prophet Muhammad ﷺ</p>
+        </div>
+        <div class="bg-gradient-to-br from-blue-600 to-blue-800 rounded-2xl p-8 text-white relative overflow-hidden">
+         <div class="absolute top-0 right-0 w-32 h-32 bg-white/10 rounded-full -translate-y-1/2 translate-x-1/2"></div><i data-lucide="heart" class="w-10 h-10 mb-4 opacity-80"></i>
+         <h3 class="text-xl font-bold mb-3">Remember Allah</h3>
+         <p class="text-white/80 text-sm">"Verily, in the remembrance of Allah do hearts find rest." - Quran 13:28</p>
+        </div>
+       </div>
+      </div>
+     </section><!-- Latest Articles Preview -->
+     <section class="py-16 lg:py-24 bg-beige">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="text-center mb-12">
+        <span class="text-gold font-medium text-sm tracking-wider uppercase">Knowledge</span>
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mt-2 star-decoration font-arabic">Latest Articles</h2>
+       </div>
+       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <article class="card-hover bg-white rounded-2xl overflow-hidden">
+         <div class="h-48 bg-gradient-to-br from-emerald-primary/20 to-emerald-primary/5 flex items-center justify-center">
+          <i data-lucide="book-open" class="w-16 h-16 text-emerald-primary/40"></i>
+         </div>
+         <div class="p-6">
+          <span class="text-xs text-gold font-medium uppercase tracking-wider">Faith</span>
+          <h3 class="text-lg font-bold text-gray-800 mt-2 mb-3">The Five Pillars of Islam</h3>
+          <p class="text-gray-600 text-sm mb-4">Understanding the foundational practices that every Muslim should follow.</p><button onclick="navigateTo('articles')" class="text-emerald-primary font-medium text-sm hover:underline">Read Article →</button>
+         </div>
+        </article>
+        <article class="card-hover bg-white rounded-2xl overflow-hidden">
+         <div class="h-48 bg-gradient-to-br from-gold/20 to-gold/5 flex items-center justify-center">
+          <i data-lucide="sunrise" class="w-16 h-16 text-gold/40"></i>
+         </div>
+         <div class="p-6">
+          <span class="text-xs text-gold font-medium uppercase tracking-wider">Spirituality</span>
+          <h3 class="text-lg font-bold text-gray-800 mt-2 mb-3">Benefits of Fajr Prayer</h3>
+          <p class="text-gray-600 text-sm mb-4">Discover the spiritual and worldly benefits of praying at dawn.</p><button onclick="navigateTo('articles')" class="text-emerald-primary font-medium text-sm hover:underline">Read Article →</button>
+         </div>
+        </article>
+        <article class="card-hover bg-white rounded-2xl overflow-hidden">
+         <div class="h-48 bg-gradient-to-br from-blue-500/20 to-blue-500/5 flex items-center justify-center">
+          <i data-lucide="heart-handshake" class="w-16 h-16 text-blue-500/40"></i>
+         </div>
+         <div class="p-6">
+          <span class="text-xs text-gold font-medium uppercase tracking-wider">Character</span>
+          <h3 class="text-lg font-bold text-gray-800 mt-2 mb-3">Patience in Islam</h3>
+          <p class="text-gray-600 text-sm mb-4">Learning the virtue of patience (Sabr) from the Quran and Sunnah.</p><button onclick="navigateTo('articles')" class="text-emerald-primary font-medium text-sm hover:underline">Read Article →</button>
+         </div>
+        </article>
+       </div>
+      </div>
+     </section>
+    </div><!-- Prophets Page -->
+    <div id="page-prophets" class="hidden">
+     <div class="bg-gradient-to-br from-emerald-primary to-emerald-dark py-16 islamic-pattern relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+       <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 font-arabic">Stories of the Prophets</h1>
+       <p class="text-white/80 text-lg max-w-2xl mx-auto">Learn from the blessed lives of Allah's messengers (peace be upon them all)</p>
+      </div>
+     </div>
+     <section class="py-16 bg-beige">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="prophets-grid">
+        <!-- Prophet cards will be rendered here -->
+       </div>
+      </div>
+     </section>
+    </div><!-- Prophet Detail Page -->
+    <div id="page-prophet-detail" class="hidden">
+     <div id="prophet-detail-content">
+      <!-- Dynamic content -->
+     </div>
+    </div><!-- Duas Page -->
+    <div id="page-duas" class="hidden">
+     <div class="bg-gradient-to-br from-emerald-primary to-emerald-dark py-16 islamic-pattern relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+       <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 font-arabic">Authentic Duas</h1>
+       <p class="text-white/80 text-lg max-w-2xl mx-auto">Supplications from the Quran and Sunnah for every occasion</p>
+      </div>
+     </div>
+     <section class="py-16 bg-beige">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+       <!-- Category Tabs -->
+       <div class="flex flex-wrap justify-center gap-3 mb-12">
+        <button onclick="filterDuas('all')" class="dua-tab active px-6 py-2 bg-emerald-primary text-white rounded-full font-medium transition-all">All Duas</button> <button onclick="filterDuas('daily')" class="dua-tab px-6 py-2 bg-white text-gray-700 rounded-full font-medium hover:bg-emerald-primary/10 transition-all">Daily</button> <button onclick="filterDuas('protection')" class="dua-tab px-6 py-2 bg-white text-gray-700 rounded-full font-medium hover:bg-emerald-primary/10 transition-all">Protection</button> <button onclick="filterDuas('guidance')" class="dua-tab px-6 py-2 bg-white text-gray-700 rounded-full font-medium hover:bg-emerald-primary/10 transition-all">Guidance</button> <button onclick="filterDuas('success')" class="dua-tab px-6 py-2 bg-white text-gray-700 rounded-full font-medium hover:bg-emerald-primary/10 transition-all">Success</button>
+       </div>
+       <div class="grid md:grid-cols-2 gap-6" id="duas-grid">
+        <!-- Duas will be rendered here -->
+       </div>
+      </div>
+     </section>
+    </div><!-- Dua Detail Page -->
+    <div id="page-dua-detail" class="hidden">
+     <div id="dua-detail-content">
+      <!-- Dynamic content -->
+     </div>
+    </div><!-- Articles Page -->
+    <div id="page-articles" class="hidden">
+     <div class="bg-gradient-to-br from-emerald-primary to-emerald-dark py-16 islamic-pattern relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+       <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 font-arabic">Islamic Articles</h1>
+       <p class="text-white/80 text-lg max-w-2xl mx-auto">Deepen your knowledge with educational content</p>
+      </div>
+     </div>
+     <section class="py-16 bg-beige">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8" id="articles-grid">
+        <!-- Articles rendered here -->
+       </div>
+      </div>
+     </section>
+    </div><!-- About Page -->
+    <div id="page-about" class="hidden">
+     <div class="bg-gradient-to-br from-emerald-primary to-emerald-dark py-16 islamic-pattern relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+       <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 font-arabic">About NoorPath</h1>
+       <p class="text-white/80 text-lg max-w-2xl mx-auto">Our mission to spread Islamic knowledge</p>
+      </div>
+     </div>
+     <section class="py-16 bg-beige">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+       <div class="bg-white rounded-2xl p-8 md:p-12 shadow-lg">
+        <div class="text-center mb-8">
+         <div class="w-20 h-20 mx-auto bg-emerald-primary/10 rounded-full flex items-center justify-center mb-4">
+          <i data-lucide="book-heart" class="w-10 h-10 text-emerald-primary"></i>
+         </div>
+         <h2 class="text-2xl font-bold text-gray-800 font-arabic">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</h2>
+        </div>
+        <div class="prose prose-lg max-w-none text-gray-700">
+         <p class="mb-6">NoorPath is dedicated to providing authentic Islamic education based on the Quran and authentic Hadith. Our mission is to make Islamic knowledge accessible to Muslims around the world.</p>
+         <h3 class="text-xl font-bold text-emerald-primary mb-4">Our Mission</h3>
+         <p class="mb-6">We believe that learning about the lives of the Prophets (peace be upon them) and the powerful supplications taught by our beloved Prophet Muhammad ﷺ can transform our lives and bring us closer to Allah.</p>
+         <h3 class="text-xl font-bold text-emerald-primary mb-4">Our Sources</h3>
+         <p class="mb-6">All content on NoorPath is derived from authentic sources including the Holy Quran, Sahih Bukhari, Sahih Muslim, and other authenticated collections of Hadith. We strive for accuracy and authenticity in all our content.</p>
+         <h3 class="text-xl font-bold text-emerald-primary mb-4">Our Values</h3>
+         <ul class="list-disc pl-6 mb-6 space-y-2">
+          <li>Authenticity in Islamic knowledge</li>
+          <li>Accessibility for all Muslims</li>
+          <li>Respect for scholarly tradition</li>
+          <li>Clear and beautiful presentation</li>
+         </ul>
+         <div class="bg-beige rounded-xl p-6 text-center mt-8">
+          <p class="text-emerald-primary font-arabic text-xl mb-2">"وَقُل رَّبِّ زِدْنِي عِلْمًا"</p>
+          <p class="text-gray-600 italic">"And say: My Lord, increase me in knowledge." - Quran 20:114</p>
+         </div>
+        </div>
+       </div>
+      </div>
+     </section>
+    </div>
+   </main><!-- Footer -->
+   <footer class="bg-gray-900 text-white pt-16 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+     <div class="grid md:grid-cols-4 gap-8 mb-12">
+      <!-- Brand -->
+      <div class="md:col-span-2">
+       <div class="flex items-center gap-2 mb-4">
+        <div class="w-10 h-10 bg-emerald-primary rounded-lg flex items-center justify-center">
+         <svg viewbox="0 0 24 24" class="w-6 h-6 text-white" fill="currentColor">
+          <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+         </svg>
+        </div><span class="text-xl font-bold font-arabic">NoorPath</span>
+       </div>
+       <p class="text-gray-400 mb-4 max-w-md">Providing authentic Islamic education based on the Quran and Sunnah. Learn about the Prophets and discover powerful duas.</p>
+       <div class="flex gap-4">
+        <a href="#" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-primary transition-colors"> <i data-lucide="twitter" class="w-5 h-5"></i> </a> <a href="#" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-primary transition-colors"> <i data-lucide="facebook" class="w-5 h-5"></i> </a> <a href="#" class="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-emerald-primary transition-colors"> <i data-lucide="instagram" class="w-5 h-5"></i> </a>
+       </div>
+      </div><!-- Quick Links -->
+      <div>
+       <h4 class="font-bold mb-4 text-gold">Quick Links</h4>
+       <ul class="space-y-2 text-gray-400">
+        <li><a href="#" onclick="navigateTo('home')" class="hover:text-white transition-colors">Home</a></li>
+        <li><a href="#" onclick="navigateTo('prophets')" class="hover:text-white transition-colors">Prophet Stories</a></li>
+        <li><a href="#" onclick="navigateTo('duas')" class="hover:text-white transition-colors">Duas</a></li>
+        <li><a href="#" onclick="navigateTo('articles')" class="hover:text-white transition-colors">Articles</a></li>
+        <li><a href="#" onclick="navigateTo('about')" class="hover:text-white transition-colors">About</a></li>
+       </ul>
+      </div><!-- Newsletter -->
+      <div>
+       <h4 class="font-bold mb-4 text-gold">Newsletter</h4>
+       <p class="text-gray-400 text-sm mb-4">Subscribe for weekly Islamic reminders</p>
+       <form onsubmit="handleNewsletter(event)" class="space-y-3">
+        <input type="email" placeholder="Your email" class="w-full px-4 py-2 bg-white/10 rounded-lg text-white placeholder:text-gray-500 outline-none focus:ring-2 focus:ring-emerald-primary" required> <button type="submit" class="w-full px-4 py-2 bg-emerald-primary hover:bg-emerald-dark rounded-lg font-medium transition-colors">Subscribe</button>
+       </form>
+      </div>
+     </div><!-- Islamic Quote -->
+     <div class="text-center py-8 border-t border-white/10">
+      <p id="footer-quote" class="text-gold font-arabic text-lg mb-2">"إِنَّ مَعَ الْعُسْرِ يُسْرًا"</p>
+      <p class="text-gray-400 text-sm italic">"Verily, with hardship comes ease." - Quran 94:6</p>
+     </div><!-- Copyright -->
+     <div class="text-center text-gray-500 text-sm pt-4 border-t border-white/10">
+      <p>© 2024 NoorPath. All rights reserved. Made with ❤️ for the Ummah.</p>
+     </div>
+    </div>
+   </footer>
+  </div>
+  <script>
+    // Data
+    const prophets = [
+      {
+        id: 'adam',
+        name: 'Prophet Adam (AS)',
+        arabicName: 'آدم عليه السلام',
+        title: 'The First Human',
+        color: 'from-emerald-primary to-emerald-dark',
+        icon: 'user',
+        shortDesc: 'The first human and prophet, created by Allah from clay.',
+        biography: 'Prophet Adam (peace be upon him) was the first human being created by Allah. He was created from clay and Allah breathed life into him. Allah taught Adam the names of all things and commanded the angels to prostrate before him.',
+        events: ['Created from clay by Allah', 'Taught the names of all things', 'Angels commanded to prostrate', 'Placed in Paradise', 'Tested by Iblis', 'Descended to Earth', 'Repented and was forgiven'],
+        lessons: ['Importance of repentance', 'Danger of arrogance', 'Allah\'s vast mercy', 'Humans are honored'],
+        references: ['Surah Al-Baqarah 2:30-39', 'Surah Al-A\'raf 7:11-25']
+      },
+      {
+        id: 'idris',
+        name: 'Prophet Idris (AS)',
+        arabicName: 'إدريس عليه السلام',
+        title: 'The One Raised in Rank',
+        color: 'from-teal-600 to-teal-800',
+        icon: 'star',
+        shortDesc: 'Elevated in rank by Allah and taken to heaven without death.',
+        biography: 'Prophet Idris (Enoch, peace be upon him) was the first prophet after Adam and Nuh. He preached to his people and called them to obedience. Allah raised him to a high rank and took him to heaven without experiencing death.',
+        events: ['Called people to Allah', 'Known for truthfulness', 'Raised to high rank', 'Taken to heaven alive', 'Established Islamic practices'],
+        lessons: ['Patience in preaching', 'Truthfulness in words and deeds', 'Reward for righteousness', 'Allah\'s special favor'],
+        references: ['Surah Maryam 19:56-57', 'Surah Al-Anbiya 21:85']
+      },
+      {
+        id: 'nuh',
+        name: 'Prophet Nuh (AS)',
+        arabicName: 'نوح عليه السلام',
+        title: 'The Preacher of Faith',
+        color: 'from-blue-600 to-blue-800',
+        icon: 'anchor',
+        shortDesc: 'Preached for 950 years; saved the believers from the Great Flood.',
+        biography: 'Prophet Nuh (Noah, peace be upon him) preached to his people for 950 years. Despite tireless efforts, only a few believed. Allah commanded him to build an ark, and when the great flood came, he and the believers were saved.',
+        events: ['Preached for 950 years', 'Faced rejection and mockery', 'Commanded to build the Ark', 'Gathered believers and animals', 'Great flood destroyed disbelievers', 'Ark landed on Mount Judi'],
+        lessons: ['Patience in calling', 'Trust in Allah\'s plan', 'Family ties don\'t save from disbelief', 'Allah protects believers'],
+        references: ['Surah Nuh 71:1-28', 'Surah Hud 11:25-49']
+      },
+      {
+        id: 'hud',
+        name: 'Prophet Hud (AS)',
+        arabicName: 'هود عليه السلام',
+        title: 'The Messenger to Ad',
+        color: 'from-orange-600 to-orange-800',
+        icon: 'wind',
+        shortDesc: 'Sent to the people of Ad who were destroyed by a fierce wind.',
+        biography: 'Prophet Hud (peace be upon him) was sent to the people of Ad in Yemen. He called them to worship Allah alone and abandon their idolatry, but they rejected his message. Allah destroyed them with a fierce wind.',
+        events: ['Sent to the people of Ad', 'Called to monotheism', 'Rejected by his people', 'Warned of punishment', 'Ad destroyed by wind', 'Believers saved with Hud'],
+        lessons: ['Warning before punishment', 'Consequences of disbelief', 'Allah\'s power over nature', 'Believers are always saved'],
+        references: ['Surah Al-A\'raf 7:65-72', 'Surah Hud 11:50-60']
+      },
+      {
+        id: 'salih',
+        name: 'Prophet Salih (AS)',
+        arabicName: 'صالح عليه السلام',
+        title: 'The Messenger to Thamud',
+        color: 'from-red-600 to-red-800',
+        icon: 'zap',
+        shortDesc: 'Sent to Thamud with the sign of a she-camel.',
+        biography: 'Prophet Salih (peace be upon him) was sent to the people of Thamud. He performed the miracle of the she-camel but they rejected him and hamstrung it. Allah destroyed them with a terrible blast.',
+        events: ['Sent to Thamud', 'Called to worship Allah', 'Gave sign of the she-camel', 'People rejected message', 'She-camel was hamstrung', 'Thamud destroyed by earthquake', 'Believers escaped with Salih'],
+        lessons: ['Signs are given but rejected', 'Consequences of arrogance', 'Allah\'s justice is swift', 'Believers protected from punishment'],
+        references: ['Surah Al-A\'raf 7:73-79', 'Surah Hud 11:61-68']
+      },
+      {
+        id: 'ibrahim',
+        name: 'Prophet Ibrahim (AS)',
+        arabicName: 'إبراهيم عليه السلام',
+        title: 'The Friend of Allah',
+        color: 'from-amber-600 to-amber-800',
+        icon: 'flame',
+        shortDesc: 'Khalilullah - tested with fire, built the Kaaba, father of prophets.',
+        biography: 'Prophet Ibrahim (Abraham, peace be upon him) is Khalilullah - the Friend of Allah. He challenged idolatry, was thrown in fire but saved, built the Kaaba with Ismail, and was tested with sacrificing his son.',
+        events: ['Questioned idol worship', 'Debated with King Nimrod', 'Thrown into fire - unharmed', 'Migrated for Allah', 'Built Kaaba with Ismail', 'Tested to sacrifice son', 'Passed all tests'],
+        lessons: ['Stand against falsehood', 'Complete submission', 'Allah is the protector', 'Building legacy of faith'],
+        references: ['Surah Al-Baqarah 2:124-132', 'Surah Al-Anbiya 21:51-73']
+      },
+      {
+        id: 'lut',
+        name: 'Prophet Lut (AS)',
+        arabicName: 'لوط عليه السلام',
+        title: 'The Preacher Against Immorality',
+        color: 'from-pink-600 to-pink-800',
+        icon: 'alert-triangle',
+        shortDesc: 'Warned against shameful acts; his people were destroyed.',
+        biography: 'Prophet Lut (Lot, peace be upon him) was sent to warn his people against immoral practices. He preached to them for 950 years but was rejected. Allah destroyed them with a dreadful chastisement.',
+        events: ['Called to righteousness', 'Warned against indecency', 'People rejected message', 'Only believers left with him', 'Cities destroyed with stones', 'Angels saved him and believers'],
+        lessons: ['Stand against immorality', 'Consequences of deviation', 'Allah\'s punishment for sin', 'Faithful are always saved'],
+        references: ['Surah Al-A\'raf 7:80-84', 'Surah Hud 11:74-83']
+      },
+      {
+        id: 'ismail',
+        name: 'Prophet Ismail (AS)',
+        arabicName: 'إسماعيل عليه السلام',
+        title: 'The Sacrifice',
+        color: 'from-cyan-600 to-cyan-800',
+        icon: 'heart',
+        shortDesc: 'Son of Ibrahim, ready to be sacrificed, father of Arabic prophets.',
+        biography: 'Prophet Ismail (Ishmael, peace be upon him) was the son of Prophet Ibrahim. He was born to Hagar and was willing to be sacrificed in obedience to Allah. He helped his father build the Kaaba and fathered the line of prophets in Arabia.',
+        events: ['Born to Ibrahim and Hagar', 'Left in Zamzam valley', 'Water of Zamzam gushed forth', 'Tested for sacrifice', 'Ransomed with ram', 'Helped build Kaaba', 'Father of Arabian prophets'],
+        lessons: ['Obedience to parents and Allah', 'Submission and willingness', 'Blessings from hardship', 'Legacy of faith'],
+        references: ['Surah Al-Baqarah 2:125-129', 'Surah As-Saffat 37:100-113']
+      },
+      {
+        id: 'ishaq',
+        name: 'Prophet Ishaq (AS)',
+        arabicName: 'إسحاق عليه السلام',
+        title: 'The Righteous Son',
+        color: 'from-violet-600 to-violet-800',
+        icon: 'smile',
+        shortDesc: 'Granted to Ibrahim and Sarah in old age; preached righteousness.',
+        biography: 'Prophet Ishaq (Isaac, peace be upon him) was the son of Prophet Ibrahim, granted to him and Sarah in their old age. He was a righteous prophet and preacher, and father of Prophet Yaqub.',
+        events: ['Born to Ibrahim in old age', 'Allah blessed him', 'Preached to his people', 'Righteousness and piety', 'Father of Yaqub', 'Called to worship Allah'],
+        lessons: ['Blessings come in their time', 'Parental righteousness', 'Patience and faith', 'Continuation of prophethood'],
+        references: ['Surah Al-Anbiya 21:72-73', 'Surah As-Saffat 37:112-113']
+      },
+      {
+        id: 'yaqub',
+        name: 'Prophet Yaqub (AS)',
+        arabicName: 'يعقوب عليه السلام',
+        title: 'Israel',
+        color: 'from-indigo-600 to-indigo-800',
+        icon: 'crown',
+        shortDesc: 'Also called Israel; father of the twelve tribes of Israel.',
+        biography: 'Prophet Yaqub (Jacob, peace be upon him) was the son of Ishaq and grandson of Ibrahim. He was given the name Israel and was the father of twelve sons, including Prophet Yusuf. He preached monotheism to his family.',
+        events: ['Son of Ishaq', 'Wrestling with angel', 'Named Israel', 'Had twelve sons', 'Father of Yusuf', 'Migrated to Egypt', 'Preached to his children'],
+        lessons: ['Patience through hardship', 'Family guidance', 'Maintaining faith', 'Continuity of revelation'],
+        references: ['Surah Al-Baqarah 2:132-133', 'Surah Yusuf 12:6-8']
+      },
+      {
+        id: 'yusuf',
+        name: 'Prophet Yusuf (AS)',
+        arabicName: 'يوسف عليه السلام',
+        title: 'The Beautiful One',
+        color: 'from-yellow-600 to-yellow-800',
+        icon: 'gift',
+        shortDesc: 'Sold into slavery, imprisoned, but made lord of Egypt by Allah.',
+        biography: 'Prophet Yusuf (Joseph, peace be upon him) had the most beautiful of stories. Thrown into a well by brothers, sold into slavery, imprisoned falsely, he was eventually made viceroy of Egypt. His purity and chastity were tested but he remained steadfast.',
+        events: ['Most beautiful of stories', 'Thrown in well by brothers', 'Sold into slavery', 'False accusations', 'Imprisoned unjustly', 'Interpreted dreams', 'Made viceroy of Egypt', 'Reunited with family'],
+        lessons: ['Patience in trials', 'Chastity and purity', 'Trust in Allah\'s plan', 'Allah\'s help for the steadfast'],
+        references: ['Surah Yusuf 12:1-111']
+      },
+      {
+        id: 'shuayb',
+        name: 'Prophet Shuayb (AS)',
+        arabicName: 'شعيب عليه السلام',
+        title: 'The Preacher to Midyan',
+        color: 'from-lime-600 to-lime-800',
+        icon: 'scale',
+        shortDesc: 'Called people to honesty in trade and justice in dealings.',
+        biography: 'Prophet Shuayb (Jethro, peace be upon him) was sent to Midyan. He called his people to worship Allah alone and to be honest in commerce and fair in dealing. When they rejected him, Allah punished them with the blast of the trumpet.',
+        events: ['Sent to Midyan and Ahl al-Ayka', 'Called to justice in trade', 'Warned against fraud', 'People rejected message', 'Warned of punishment', 'Destroyed by blast', 'Believers saved with Shuayb'],
+        lessons: ['Honesty in dealings', 'Fairness in commerce', 'Consequences of cheating', 'Justice for all'],
+        references: ['Surah Al-A\'raf 7:85-93', 'Surah Hud 11:84-95']
+      },
+      {
+        id: 'ayyub',
+        name: 'Prophet Ayyub (AS)',
+        arabicName: 'أيوب عليه السلام',
+        title: 'The Patient One',
+        color: 'from-rose-600 to-rose-800',
+        icon: 'heart-crack',
+        shortDesc: 'Tested with trials but remained patient; symbol of endurance.',
+        biography: 'Prophet Ayyub (Job, peace be upon him) is a symbol of patience. He was afflicted with severe trials and sickness for many years but never lost faith in Allah. When he called upon Allah in his distress, Allah healed him and restored his family and wealth.',
+        events: ['Tested with trials', 'Afflicted with sickness', 'Lost children and wealth', 'Remained patient', 'Invoked Allah\'s mercy', 'Healed and restored', 'Given double of what was lost'],
+        lessons: ['Patience in adversity', 'Reliance on Allah', 'Never lose hope', 'Allah tests to strengthen'],
+        references: ['Surah Al-Anbiya 21:83-84', 'Surah As-Sad 38:41-44']
+      },
+      {
+        id: 'dhulkifl',
+        name: 'Prophet Dhul-Kifl (AS)',
+        arabicName: 'ذو الكفل عليه السلام',
+        title: 'The One of the Share',
+        color: 'from-green-600 to-green-800',
+        icon: 'shield-check',
+        shortDesc: 'Known for patience and good conduct; righteous in his deeds.',
+        biography: 'Prophet Dhul-Kifl (peace be upon him) was a righteous prophet mentioned in the Quran alongside other great prophets. He was known for his patience, good character, and righteous deeds in guiding his people.',
+        events: ['Righteous prophet', 'Known for patience', 'Good character', 'Guided his people', 'Mentioned with great prophets', 'Preached monotheism'],
+        lessons: ['Righteousness and conduct', 'Patience in leadership', 'Consistency in faith', 'Good character as service'],
+        references: ['Surah Al-Anbiya 21:85-86', 'Surah As-Sad 38:48']
+      },
+      {
+        id: 'musa',
+        name: 'Prophet Musa (AS)',
+        arabicName: 'موسى عليه السلام',
+        title: 'The One Who Spoke to Allah',
+        color: 'from-purple-600 to-purple-800',
+        icon: 'staff',
+        shortDesc: 'Spoke to Allah directly; freed Israel from Egypt; received Torah.',
+        biography: 'Prophet Musa (Moses, peace be upon him) spoke directly with Allah. Raised in Pharaoh\'s palace, he freed the Children of Israel from slavery, parted the Red Sea, and received the Torah at Mount Sinai.',
+        events: ['Raised in Pharaoh\'s palace', 'Fled to Madyan', 'Burning bush revelation', 'Confronted Pharaoh', 'Ten Plagues', 'Parted Red Sea', 'Received Torah at Sinai'],
+        lessons: ['Trust Allah\'s plan', 'Stand against tyranny', 'Patience with people', 'Allah\'s miracles aid believers'],
+        references: ['Surah Al-Qasas 28:1-43', 'Surah Ta-Ha 20:9-98']
+      },
+      {
+        id: 'harun',
+        name: 'Prophet Harun (AS)',
+        arabicName: 'هارون عليه السلام',
+        title: 'The Supporter',
+        color: 'from-blue-700 to-blue-900',
+        icon: 'hands-praying',
+        shortDesc: 'Brother of Musa; supported him in his mission; High Priest.',
+        biography: 'Prophet Harun (Aaron, peace be upon him) was the brother of Prophet Musa. He supported Musa in his mission against Pharaoh and was made a High Priest to guide the Children of Israel.',
+        events: ['Brother of Musa', 'Supported Musa\'s mission', 'Helped free Israel', 'Made High Priest', 'Preached to people', 'Managed worship', 'Died in Sinai'],
+        lessons: ['Supporting the righteous', 'Roles in guidance', 'Unity in purpose', 'Spiritual leadership'],
+        references: ['Surah Ta-Ha 20:29-36', 'Surah Al-Furqan 25:35']
+      },
+      {
+        id: 'dawud',
+        name: 'Prophet Dawud (AS)',
+        arabicName: 'داود عليه السلام',
+        title: 'The Strong and Just King',
+        color: 'from-stone-700 to-stone-900',
+        icon: 'crown',
+        shortDesc: 'Mighty warrior and just ruler; composed the Psalms.',
+        biography: 'Prophet Dawud (David, peace be upon him) was a mighty warrior, just king, and righteous prophet. He defeated Goliath with a stone and sling, established a strong kingdom, and composed the Psalms (Zabur) which he recited with melodious voice.',
+        events: ['Defeated Goliath', 'Made king of Israel', 'Established strong kingdom', 'Composed Psalms', 'Just ruler', 'Subdued mountains and birds', 'Preached righteousness'],
+        lessons: ['Trust in Allah over strength', 'Justice in rulership', 'Mercy and clemency', 'Praise and remembrance of Allah'],
+        references: ['Surah Al-Baqarah 2:251', 'Surah Saba 34:10-11']
+      },
+      {
+        id: 'sulayman',
+        name: 'Prophet Sulayman (AS)',
+        arabicName: 'سليمان عليه السلام',
+        title: 'The Wise King',
+        color: 'from-fuchsia-600 to-fuchsia-800',
+        icon: 'crown',
+        shortDesc: 'Possessed kingdom never given to anyone; commanded jinns and wind.',
+        biography: 'Prophet Sulayman (Solomon, peace be upon him) possessed a kingdom unequaled. He prayed to Allah for wisdom and was granted miracles including command over the wind, jinns, and understanding of birds\' speech.',
+        events: ['Prayed for wisdom', 'Given unequaled kingdom', 'Commanded jinns', 'Controlled the wind', 'Understood bird speech', 'Melted brass', 'Built throne of Bilqis', 'Tested wealth and people'],
+        lessons: ['Wisdom is superior to strength', 'Gratitude for blessings', 'Use power justly', 'Mercy in leadership'],
+        references: ['Surah An-Naml 27:15-19', 'Surah Saba 34:12-13']
+      },
+      {
+        id: 'ilyas',
+        name: 'Prophet Ilyas (AS)',
+        arabicName: 'إلياس عليه السلام',
+        title: 'The One Who Mocked the Idols',
+        color: 'from-lime-700 to-lime-900',
+        icon: 'zap',
+        shortDesc: 'Preached against idolatry; called people to worship Allah alone.',
+        biography: 'Prophet Ilyas (Elijah, peace be upon him) was sent to call his people away from idolatry. He challenged the priests of Baal and mocked their false gods. He was among the righteous prophets who preached monotheism.',
+        events: ['Called against idolatry', 'Mocked false priests', 'Stood firm on monotheism', 'Challenged idolaters', 'Preached righteousness', 'Among the righteous'],
+        lessons: ['Courage against idolatry', 'Standing alone if needed', 'Unwavering faith', 'Mockery of falsehood'],
+        references: ['Surah As-Saffat 37:123-132', 'Surah Al-Anbiya 21:85']
+      },
+      {
+        id: 'alyasa',
+        name: 'Prophet Al-Yasa (AS)',
+        arabicName: 'اليسع عليه السلام',
+        title: 'The Successor',
+        color: 'from-teal-700 to-teal-900',
+        icon: 'trending-up',
+        shortDesc: 'Succeeded Ilyas in calling to monotheism; performed miracles.',
+        biography: 'Prophet Al-Yasa (Elisha, peace be upon him) was the successor of Prophet Ilyas. He was from the righteous prophets who preached monotheism and performed miracles by the will of Allah.',
+        events: ['Succeeded Prophet Ilyas', 'Called to monotheism', 'Performed miracles', 'Healed the sick', 'Preached righteousness', 'Among the righteous'],
+        lessons: ['Succession in faith', 'Continuation of mission', 'Miracles from Allah', 'Steadfastness'],
+        references: ['Surah As-Saffat 37:123-132', 'Surah Al-Anbiya 21:85']
+      },
+      {
+        id: 'yunus',
+        name: 'Prophet Yunus (AS)',
+        arabicName: 'يونس عليه السلام',
+        title: 'The Grateful One',
+        color: 'from-cyan-700 to-cyan-900',
+        icon: 'fish',
+        shortDesc: 'Swallowed by whale; preached to Nineveh; 100,000 believed.',
+        biography: 'Prophet Yunus (Jonah, peace be upon him) was sent to the people of Nineveh. When they rejected him, he left in anger. A whale swallowed him, and from inside the whale, he repented and called to Allah. His people then believed.',
+        events: ['Sent to Nineveh', 'People rejected message', 'Left in anger', 'Swallowed by whale', 'Repented in darkness', 'Whale cast him out', 'People believed later'],
+        lessons: ['Never despair of Allah\'s mercy', 'Repentance is always open', 'Patience in trials', 'Allah\'s blessings through hardship'],
+        references: ['Surah Yunus 10:98', 'Surah As-Saffat 37:139-148']
+      },
+      {
+        id: 'zakariya',
+        name: 'Prophet Zakariya (AS)',
+        arabicName: 'زكريا عليه السلام',
+        title: 'The Caretaker of Maryam',
+        color: 'from-amber-700 to-amber-900',
+        icon: 'heart-open',
+        shortDesc: 'Elderly, granted Yahya; cared for Maryam (Mary).',
+        biography: 'Prophet Zakariya (Zechariah, peace be upon him) was an old man who prayed to Allah for a heir. Allah granted him Yahya (John) as a son despite his age and his wife\'s barrenness. He was the caretaker of Maryam.',
+        events: ['Aged and childless', 'Prayed for heir', 'Given son Yahya', 'Cared for Maryam', 'Witnessed miracles of Maryam', 'Righteousness rewarded'],
+        lessons: ['Never give up hope in Allah', 'Allah\'s blessings surprising', 'Care for the vulnerable', 'Trust in divine timing'],
+        references: ['Surah Maryam 19:1-15', 'Surah Al-Imran 3:37-41']
+      },
+      {
+        id: 'yahya',
+        name: 'Prophet Yahya (AS)',
+        arabicName: 'يحيى عليه السلام',
+        title: 'The Truthful',
+        color: 'from-green-700 to-green-900',
+        icon: 'message-circle',
+        shortDesc: 'Granted to aged parents; preached purity; martyr.',
+        biography: 'Prophet Yahya (John, peace be upon him) was the son of Zakariya and Elizabeth. He was given wisdom and strength from childhood. He preached to his people calling them to righteousness and was later martyred.',
+        events: ['Born to aged parents', 'Gave him wisdom and strength', 'Preached righteousness', 'Called to purity', 'Was truthful', 'Chaste and righteous', 'Martyred for faith'],
+        lessons: ['Youth in righteousness', 'Purity and chastity', 'Steadfastness unto death', 'Sacrifice for truth'],
+        references: ['Surah Maryam 19:12-15', 'Surah Al-Anbiya 21:72-73']
+      },
+      {
+        id: 'isa',
+        name: 'Prophet Isa (AS)',
+        arabicName: 'عيسى عليه السلام',
+        title: 'The Spirit of Allah',
+        color: 'from-sky-600 to-sky-800',
+        icon: 'star',
+        shortDesc: 'Born miraculously; healed sick; raised dead; will return.',
+        biography: 'Prophet Isa (Jesus, peace be upon him) was born miraculously to Maryam without a father. He performed miracles by Allah\'s permission and was raised to the heavens. He will return before the Day of Judgment.',
+        events: ['Born miraculously to Maryam', 'Spoke in cradle', 'Given Injeel', 'Performed miracles', 'Healed the sick', 'Raised the dead', 'Raised to heaven', 'Will return before judgment'],
+        lessons: ['Allah can create by His will', 'Miracles are from Allah alone', 'Patience against disbelief', 'Worship Allah alone'],
+        references: ['Surah Maryam 19:16-40', 'Surah Al-Imran 3:45-59']
+      },
+      {
+        id: 'muhammad',
+        name: 'Prophet Muhammad (PBUH)',
+        arabicName: 'محمد صلى الله عليه وسلم',
+        title: 'The Seal of Prophets',
+        color: 'from-emerald-600 to-emerald-900',
+        icon: 'sun',
+        shortDesc: 'The final messenger sent as a mercy to all mankind.',
+        biography: 'Prophet Muhammad (peace and blessings be upon him) is the final messenger of Allah. Born in Makkah, he received revelation at age 40 and spent 23 years calling humanity to Islam. His life is the perfect example for all Muslims.',
+        events: ['Born in Makkah', 'Known as Al-Amin before prophethood', 'First revelation in Hira cave', 'Preached in Makkah 13 years', 'Made Hijrah to Madinah', 'Established Islamic state', 'Conquered Makkah', 'Delivered Final Sermon'],
+        lessons: ['Perfect character', 'Mercy for all creation', 'Justice and equality', 'Trust in Allah always'],
+        references: ['Surah Al-Ahzab 33:21', 'Surah Al-Anbiya 21:107']
+      }
+    ];
+
+    const duas = [
+      {
+        id: 'forgiveness',
+        category: 'daily',
+        title: 'Dua for Forgiveness',
+        arabic: 'رَبِّ اغْفِرْ لِي وَتُبْ عَلَيَّ إِنَّكَ أَنْتَ التَّوَّابُ الرَّحِيمُ',
+        transliteration: 'Rabbi-ghfir li wa tub \'alayya innaka anta at-tawwab ar-raheem',
+        meaning: 'My Lord, forgive me and accept my repentance. Indeed, You are the Accepting of repentance, the Merciful.',
+        when: 'After each prayer, at any time when seeking forgiveness',
+        source: 'Sahih At-Tirmidhi',
+        icon: 'heart-handshake',
+        color: 'emerald-primary'
+      },
+      {
+        id: 'guidance',
+        category: 'guidance',
+        title: 'Dua for Guidance',
+        arabic: 'اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ',
+        transliteration: 'Ihdina as-sirat al-mustaqeem',
+        meaning: 'Guide us to the straight path.',
+        when: 'In every prayer (Surah Al-Fatiha)',
+        source: 'Quran 1:6',
+        icon: 'compass',
+        color: 'gold'
+      },
+      {
+        id: 'anxiety',
+        category: 'protection',
+        title: 'Dua for Anxiety',
+        arabic: 'اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْهَمِّ وَالْحَزَنِ وَالْعَجْزِ وَالْكَسَلِ',
+        transliteration: 'Allahumma inni a\'udhu bika min al-hammi wal-hazani wal-\'ajzi wal-kasali',
+        meaning: 'O Allah, I seek refuge in You from worry, grief, incapacity, and laziness.',
+        when: 'When feeling anxious, worried, or overwhelmed',
+        source: 'Sahih Bukhari',
+        icon: 'cloud',
+        color: 'blue-500'
+      },
+      {
+        id: 'sleep',
+        category: 'daily',
+        title: 'Dua Before Sleeping',
+        arabic: 'بِاسْمِكَ اللَّهُمَّ أَمُوتُ وَأَحْيَا',
+        transliteration: 'Bismika Allahumma amutu wa ahya',
+        meaning: 'In Your name, O Allah, I die and I live.',
+        when: 'Before going to sleep',
+        source: 'Sahih Bukhari',
+        icon: 'moon',
+        color: 'purple-500'
+      },
+      {
+        id: 'success',
+        category: 'success',
+        title: 'Dua for Success',
+        arabic: 'رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي',
+        transliteration: 'Rabbi-shrah li sadri wa yassir li amri',
+        meaning: 'My Lord, expand for me my chest and ease for me my task.',
+        when: 'Before important tasks, exams, or decisions',
+        source: 'Quran 20:25-26',
+        icon: 'trophy',
+        color: 'amber-500'
+      },
+      {
+        id: 'morning',
+        category: 'daily',
+        title: 'Morning Dua',
+        arabic: 'أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ رَبِّ الْعَالَمِينَ',
+        transliteration: 'Asbahna wa asbahal-mulku lillahi Rabbil-\'aalameen',
+        meaning: 'We have reached the morning and sovereignty belongs to Allah, Lord of all worlds.',
+        when: 'Upon waking up in the morning',
+        source: 'Sahih Muslim',
+        icon: 'sunrise',
+        color: 'orange-500'
+      },
+      {
+        id: 'protection',
+        category: 'protection',
+        title: 'Dua for Protection',
+        arabic: 'بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ',
+        transliteration: 'Bismillahil-ladhi la yadurru ma\'asmihi shay\'un fil-ardi wa la fis-sama\'',
+        meaning: 'In the name of Allah, with Whose name nothing on earth or in heaven can cause harm.',
+        when: 'Morning and evening for protection',
+        source: 'Sahih At-Tirmidhi',
+        icon: 'shield',
+        color: 'indigo-500'
+      },
+      {
+        id: 'knowledge',
+        category: 'guidance',
+        title: 'Dua for Knowledge',
+        arabic: 'رَبِّ زِدْنِي عِلْمًا',
+        transliteration: 'Rabbi zidni \'ilma',
+        meaning: 'My Lord, increase me in knowledge.',
+        when: 'When studying or seeking knowledge',
+        source: 'Quran 20:114',
+        icon: 'book-open',
+        color: 'teal-500'
+      }
+    ];
+
+    const articles = [
+      { id: 1, title: 'The Five Pillars of Islam', category: 'Faith', icon: 'book-open', color: 'emerald-primary', desc: 'Understanding the foundational practices that every Muslim should follow.' },
+      { id: 2, title: 'Benefits of Fajr Prayer', category: 'Spirituality', icon: 'sunrise', color: 'gold', desc: 'Discover the spiritual and worldly benefits of praying at dawn.' },
+      { id: 3, title: 'Patience in Islam', category: 'Character', icon: 'heart-handshake', color: 'blue-500', desc: 'Learning the virtue of patience (Sabr) from the Quran and Sunnah.' },
+      { id: 4, title: 'The Importance of Family', category: 'Society', icon: 'users', color: 'purple-500', desc: 'Islamic teachings on maintaining strong family bonds.' },
+      { id: 5, title: 'Charity in Islam', category: 'Deeds', icon: 'hand-heart', color: 'amber-500', desc: 'The rewards and importance of giving in the way of Allah.' },
+      { id: 6, title: 'Seeking Knowledge', category: 'Education', icon: 'graduation-cap', color: 'teal-500', desc: 'The obligation and virtue of seeking knowledge in Islam.' }
+    ];
+
+    // State
+    let currentPage = 'home';
+    let darkMode = false;
+    let bookmarks = JSON.parse(localStorage.getItem('noorpath_bookmarks') || '[]');
+
+    // Default config
+    const defaultConfig = {
+      site_name: 'NoorPath',
+      hero_title: 'Explore the Wisdom of Islam',
+      hero_subtitle: 'Discover the inspiring stories of the Prophets and powerful Duas from the Quran and authentic Hadith',
+      footer_quote: 'إِنَّ مَعَ الْعُسْرِ يُسْرًا',
+      primary_color: '#0f766e',
+      secondary_color: '#d4af37',
+      background_color: '#f8f6f1',
+      text_color: '#1f2937',
+      accent_color: '#14b8a6',
+      font_family: 'Outfit',
+      font_size: 16
+    };
+
+    // Initialize SDK
+    if (window.elementSdk) {
+      window.elementSdk.init({
+        defaultConfig,
+        onConfigChange: async (config) => {
+          document.getElementById('site-name').textContent = config.site_name || defaultConfig.site_name;
+          document.getElementById('hero-title').textContent = config.hero_title || defaultConfig.hero_title;
+          document.getElementById('hero-subtitle').textContent = config.hero_subtitle || defaultConfig.hero_subtitle;
+          document.getElementById('footer-quote').textContent = config.footer_quote || defaultConfig.footer_quote;
+          
+          // Apply colors
+          document.documentElement.style.setProperty('--emerald-primary', config.primary_color || defaultConfig.primary_color);
+          document.documentElement.style.setProperty('--gold', config.secondary_color || defaultConfig.secondary_color);
+          
+          // Apply font
+          const font = config.font_family || defaultConfig.font_family;
+          document.body.style.fontFamily = `${font}, Outfit, sans-serif`;
+        },
+        mapToCapabilities: (config) => ({
+          recolorables: [
+            { get: () => config.background_color || defaultConfig.background_color, set: (v) => window.elementSdk.setConfig({ background_color: v }) },
+            { get: () => config.text_color || defaultConfig.text_color, set: (v) => window.elementSdk.setConfig({ text_color: v }) },
+            { get: () => config.primary_color || defaultConfig.primary_color, set: (v) => window.elementSdk.setConfig({ primary_color: v }) },
+            { get: () => config.secondary_color || defaultConfig.secondary_color, set: (v) => window.elementSdk.setConfig({ secondary_color: v }) },
+            { get: () => config.accent_color || defaultConfig.accent_color, set: (v) => window.elementSdk.setConfig({ accent_color: v }) }
+          ],
+          borderables: [],
+          fontEditable: { get: () => config.font_family || defaultConfig.font_family, set: (v) => window.elementSdk.setConfig({ font_family: v }) },
+          fontSizeable: { get: () => config.font_size || defaultConfig.font_size, set: (v) => window.elementSdk.setConfig({ font_size: v }) }
+        }),
+        mapToEditPanelValues: (config) => new Map([
+          ['site_name', config.site_name || defaultConfig.site_name],
+          ['hero_title', config.hero_title || defaultConfig.hero_title],
+          ['hero_subtitle', config.hero_subtitle || defaultConfig.hero_subtitle],
+          ['footer_quote', config.footer_quote || defaultConfig.footer_quote]
+        ])
+      });
+    }
+
+    // Navigation
+    function navigateTo(page, data = null) {
+      document.querySelectorAll('#main-content > div').forEach(el => el.classList.add('hidden'));
+      document.getElementById(`page-${page}`).classList.remove('hidden');
+      currentPage = page;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      
+      if (page === 'prophets') renderProphets();
+      if (page === 'duas') renderDuas();
+      if (page === 'articles') renderArticles();
+      
+      lucide.createIcons();
+    }
+
+    function viewProphet(id) {
+      const prophet = prophets.find(p => p.id === id);
+      if (!prophet) return;
+      
+      document.querySelectorAll('#main-content > div').forEach(el => el.classList.add('hidden'));
+      document.getElementById('page-prophet-detail').classList.remove('hidden');
+      
+      document.getElementById('prophet-detail-content').innerHTML = `
+        <div class="bg-gradient-to-br ${prophet.color} py-20 islamic-pattern relative">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="w-24 h-24 mx-auto bg-white/20 rounded-full flex items-center justify-center mb-4">
+              <i data-lucide="${prophet.icon}" class="w-12 h-12 text-white"></i>
+            </div>
+            <span class="text-white/80 font-arabic text-xl">${prophet.arabicName}</span>
+            <h1 class="text-4xl md:text-5xl font-bold text-white mt-2 font-arabic">${prophet.name}</h1>
+            <p class="text-white/80 text-lg mt-2">${prophet.title}</p>
+          </div>
+        </div>
+        
+        <section class="py-16 bg-beige">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="navigateTo('prophets')" class="flex items-center gap-2 text-emerald-primary hover:underline mb-8">
+              <i data-lucide="arrow-left" class="w-5 h-5"></i>
+              Back to All Prophets
+            </button>
+            
+            <div class="bg-white rounded-2xl p-8 md:p-12 shadow-lg">
+              <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <i data-lucide="book" class="w-6 h-6 text-emerald-primary"></i>
+                Biography
+              </h2>
+              <p class="text-gray-700 leading-relaxed mb-8">${prophet.biography}</p>
+              
+              <div class="islamic-border mb-8"></div>
+              
+              <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <i data-lucide="milestone" class="w-6 h-6 text-gold"></i>
+                Major Events
+              </h2>
+              <ul class="space-y-3 mb-8">
+                ${prophet.events.map(event => `
+                  <li class="flex items-start gap-3">
+                    <span class="w-2 h-2 bg-emerald-primary rounded-full mt-2 flex-shrink-0"></span>
+                    <span class="text-gray-700">${event}</span>
+                  </li>
+                `).join('')}
+              </ul>
+              
+              <div class="islamic-border mb-8"></div>
+              
+              <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <i data-lucide="lightbulb" class="w-6 h-6 text-amber-500"></i>
+                Lessons from the Story
+              </h2>
+              <div class="grid md:grid-cols-2 gap-4 mb-8">
+                ${prophet.lessons.map(lesson => `
+                  <div class="bg-beige rounded-xl p-4">
+                    <p class="text-gray-700">${lesson}</p>
+                  </div>
+                `).join('')}
+              </div>
+              
+              <div class="islamic-border mb-8"></div>
+              
+              <h2 class="text-2xl font-bold text-gray-800 mb-6 flex items-center gap-3">
+                <i data-lucide="book-open" class="w-6 h-6 text-blue-500"></i>
+                Quran References
+              </h2>
+              <div class="flex flex-wrap gap-3">
+                ${prophet.references.map(ref => `
+                  <span class="px-4 py-2 bg-emerald-primary/10 text-emerald-primary rounded-full text-sm font-medium">${ref}</span>
+                `).join('')}
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      lucide.createIcons();
+    }
+
+    function viewDua(id) {
+      const dua = duas.find(d => d.id === id);
+      if (!dua) return;
+      
+      document.querySelectorAll('#main-content > div').forEach(el => el.classList.add('hidden'));
+      document.getElementById('page-dua-detail').classList.remove('hidden');
+      
+      const isBookmarked = bookmarks.includes(`dua-${id}`);
+      
+      document.getElementById('dua-detail-content').innerHTML = `
+        <div class="bg-gradient-to-br from-emerald-primary to-emerald-dark py-16 islamic-pattern relative">
+          <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+            <div class="w-20 h-20 mx-auto bg-white/20 rounded-full flex items-center justify-center mb-4">
+              <i data-lucide="${dua.icon}" class="w-10 h-10 text-white"></i>
+            </div>
+            <h1 class="text-3xl md:text-4xl font-bold text-white font-arabic">${dua.title}</h1>
+          </div>
+        </div>
+        
+        <section class="py-16 bg-beige">
+          <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <button onclick="navigateTo('duas')" class="flex items-center gap-2 text-emerald-primary hover:underline mb-8">
+              <i data-lucide="arrow-left" class="w-5 h-5"></i>
+              Back to All Duas
+            </button>
+            
+            <div class="bg-white rounded-2xl p-8 md:p-12 shadow-lg">
+              <div class="text-center mb-8">
+                <p class="arabic-text text-3xl text-emerald-dark font-arabic leading-loose">${dua.arabic}</p>
+              </div>
+              
+              <div class="islamic-border mb-8"></div>
+              
+              <div class="space-y-6">
+                <div>
+                  <h3 class="text-sm font-medium text-gray-500 uppercase tracking-wider mb-2">Transliteration</h3>
+                  <p class="text-gray-700 italic text-lg">${dua.transliteration}</p>
+                </div>
+                
+                <div>
+                  <h3 class="text-sm font-medium text-gray-500 uppercase tracking-wider mb-2">Meaning</h3>
+                  <p class="text-gray-800 text-lg">${dua.meaning}</p>
+                </div>
+                
+                <div class="bg-beige rounded-xl p-6">
+                  <h3 class="text-sm font-medium text-gray-500 uppercase tracking-wider mb-2">When to Recite</h3>
+                  <p class="text-gray-700">${dua.when}</p>
+                </div>
+                
+                <div class="flex items-center justify-between pt-4">
+                  <span class="text-sm text-gray-500">Source: ${dua.source}</span>
+                  <button onclick="toggleBookmark(this, 'dua-${id}')" class="bookmark-btn flex items-center gap-2 px-4 py-2 rounded-lg transition-all ${isBookmarked ? 'bg-gold/20 text-gold' : 'bg-gray-100 text-gray-600 hover:bg-gray-200'}">
+                    <i data-lucide="bookmark" class="w-5 h-5 ${isBookmarked ? 'fill-current' : ''}"></i>
+                    ${isBookmarked ? 'Bookmarked' : 'Bookmark'}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      `;
+      
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      lucide.createIcons();
+    }
+
+    // Render functions
+    function renderProphets() {
+      const grid = document.getElementById('prophets-grid');
+      grid.innerHTML = prophets.map(prophet => `
+        <div onclick="viewProphet('${prophet.id}')" class="card-hover bg-white rounded-2xl overflow-hidden cursor-pointer group">
+          <div class="h-56 bg-gradient-to-br ${prophet.color} flex items-center justify-center relative overflow-hidden">
+            <div class="absolute inset-0 islamic-pattern opacity-30"></div>
+            <div class="text-center relative z-10">
+              <div class="w-24 h-24 mx-auto bg-white/20 rounded-full flex items-center justify-center mb-3">
+                <i data-lucide="${prophet.icon}" class="w-12 h-12 text-white"></i>
+              </div>
+              <span class="text-white/80 font-arabic text-lg">${prophet.arabicName}</span>
+            </div>
+          </div>
+          <div class="p-6">
+            <span class="text-xs text-gold font-medium uppercase tracking-wider">${prophet.title}</span>
+            <h3 class="text-xl font-bold text-gray-800 mt-1 mb-3 group-hover:text-emerald-primary transition-colors">${prophet.name}</h3>
+            <p class="text-gray-600 text-sm mb-4">${prophet.shortDesc}</p>
+            <div class="flex items-center text-emerald-primary font-medium text-sm">
+              <span>Read Full Story</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 ml-2 group-hover:translate-x-1 transition-transform"></i>
+            </div>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function renderDuas(filter = 'all') {
+      const grid = document.getElementById('duas-grid');
+      const filtered = filter === 'all' ? duas : duas.filter(d => d.category === filter);
+      
+      grid.innerHTML = filtered.map(dua => {
+        const isBookmarked = bookmarks.includes(`dua-${dua.id}`);
+        return `
+          <div class="card-hover bg-white rounded-2xl p-6 border border-gray-100">
+            <div class="flex items-start justify-between mb-4">
+              <div class="w-12 h-12 bg-${dua.color}/10 rounded-xl flex items-center justify-center">
+                <i data-lucide="${dua.icon}" class="w-6 h-6 text-${dua.color}"></i>
+              </div>
+              <button onclick="event.stopPropagation(); toggleBookmark(this, 'dua-${dua.id}')" class="bookmark-btn p-2 hover:bg-gray-100 rounded-lg transition-all">
+                <i data-lucide="bookmark" class="w-5 h-5 ${isBookmarked ? 'text-gold fill-current' : 'text-gray-400'}"></i>
+              </button>
+            </div>
+            <h3 class="text-lg font-bold text-gray-800 mb-2">${dua.title}</h3>
+            <p class="arabic-text text-emerald-dark mb-3 font-arabic text-xl">${dua.arabic}</p>
+            <p class="text-gray-500 text-sm italic mb-2">${dua.transliteration}</p>
+            <p class="text-gray-600 text-sm mb-4">${dua.meaning}</p>
+            <div class="flex items-center justify-between">
+              <span class="text-xs text-gray-400">${dua.source}</span>
+              <button onclick="viewDua('${dua.id}')" class="text-emerald-primary font-medium text-sm hover:underline">Learn more →</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function filterDuas(category) {
+      document.querySelectorAll('.dua-tab').forEach(tab => {
+        tab.classList.remove('active', 'bg-emerald-primary', 'text-white');
+        tab.classList.add('bg-white', 'text-gray-700');
+      });
+      event.target.classList.add('active', 'bg-emerald-primary', 'text-white');
+      event.target.classList.remove('bg-white', 'text-gray-700');
+      renderDuas(category);
+    }
+
+    function renderArticles() {
+      const grid = document.getElementById('articles-grid');
+      grid.innerHTML = articles.map(article => `
+        <article class="card-hover bg-white rounded-2xl overflow-hidden">
+          <div class="h-48 bg-gradient-to-br from-${article.color}/20 to-${article.color}/5 flex items-center justify-center">
+            <i data-lucide="${article.icon}" class="w-16 h-16 text-${article.color}/40"></i>
+          </div>
+          <div class="p-6">
+            <span class="text-xs text-gold font-medium uppercase tracking-wider">${article.category}</span>
+            <h3 class="text-lg font-bold text-gray-800 mt-2 mb-3">${article.title}</h3>
+            <p class="text-gray-600 text-sm mb-4">${article.desc}</p>
+            <button class="text-emerald-primary font-medium text-sm hover:underline">Read Article →</button>
+          </div>
+        </article>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    // Search
+    function toggleSearch() {
+      const overlay = document.getElementById('search-overlay');
+      overlay.classList.toggle('hidden');
+      if (!overlay.classList.contains('hidden')) {
+        document.getElementById('search-input').focus();
+      }
+      lucide.createIcons();
+    }
+
+    function handleSearch(query) {
+      const results = document.getElementById('search-results');
+      if (!query.trim()) {
+        results.innerHTML = `
+          <div class="p-6 text-center text-gray-500">
+            <i data-lucide="book-open" class="w-12 h-12 mx-auto mb-3 text-gray-300"></i>
+            <p>Start typing to search...</p>
+          </div>
+        `;
+        lucide.createIcons();
+        return;
+      }
+      
+      const q = query.toLowerCase();
+      const prophetResults = prophets.filter(p => p.name.toLowerCase().includes(q) || p.title.toLowerCase().includes(q));
+      const duaResults = duas.filter(d => d.title.toLowerCase().includes(q) || d.meaning.toLowerCase().includes(q));
+      
+      if (prophetResults.length === 0 && duaResults.length === 0) {
+        results.innerHTML = `
+          <div class="p-6 text-center text-gray-500">
+            <i data-lucide="search-x" class="w-12 h-12 mx-auto mb-3 text-gray-300"></i>
+            <p>No results found for "${query}"</p>
+          </div>
+        `;
+      } else {
+        results.innerHTML = `
+          ${prophetResults.length > 0 ? `
+            <div class="p-4 border-b border-gray-100">
+              <h4 class="text-xs font-medium text-gray-500 uppercase mb-3">Prophets</h4>
+              ${prophetResults.map(p => `
+                <button onclick="toggleSearch(); viewProphet('${p.id}')" class="w-full flex items-center gap-3 p-3 hover:bg-gray-50 rounded-lg transition-colors text-left">
+                  <div class="w-10 h-10 bg-emerald-primary/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="${p.icon}" class="w-5 h-5 text-emerald-primary"></i>
+                  </div>
+                  <div>
+                    <p class="font-medium text-gray-800">${p.name}</p>
+                    <p class="text-sm text-gray-500">${p.title}</p>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          ` : ''}
+          ${duaResults.length > 0 ? `
+            <div class="p-4">
+              <h4 class="text-xs font-medium text-gray-500 uppercase mb-3">Duas</h4>
+              ${duaResults.map(d => `
+                <button onclick="toggleSearch(); viewDua('${d.id}')" class="w-full flex items-center gap-3 p-3 hover:bg-gray-50 rounded-lg transition-colors text-left">
+                  <div class="w-10 h-10 bg-gold/10 rounded-lg flex items-center justify-center flex-shrink-0">
+                    <i data-lucide="${d.icon}" class="w-5 h-5 text-gold"></i>
+                  </div>
+                  <div>
+                    <p class="font-medium text-gray-800">${d.title}</p>
+                    <p class="text-sm text-gray-500 truncate">${d.meaning}</p>
+                  </div>
+                </button>
+              `).join('')}
+            </div>
+          ` : ''}
+        `;
+      }
+      lucide.createIcons();
+    }
+
+    // Dark mode
+    function toggleDarkMode() {
+      darkMode = !darkMode;
+      document.documentElement.classList.toggle('dark', darkMode);
+      const icon = document.getElementById('dark-mode-icon');
+      icon.setAttribute('data-lucide', darkMode ? 'sun' : 'moon');
+      lucide.createIcons();
+    }
+
+    // Mobile menu
+    function toggleMobileMenu() {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    }
+
+    // Bookmarks
+    function toggleBookmark(btn, id) {
+      const index = bookmarks.indexOf(id);
+      if (index > -1) {
+        bookmarks.splice(index, 1);
+      } else {
+        bookmarks.push(id);
+      }
+      localStorage.setItem('noorpath_bookmarks', JSON.stringify(bookmarks));
+      
+      const icon = btn.querySelector('i');
+      if (bookmarks.includes(id)) {
+        icon.classList.add('text-gold', 'fill-current');
+        icon.classList.remove('text-gray-400');
+      } else {
+        icon.classList.remove('text-gold', 'fill-current');
+        icon.classList.add('text-gray-400');
+      }
+    }
+
+    // Newsletter
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const input = e.target.querySelector('input');
+      input.value = '';
+      
+      // Show inline success message
+      const btn = e.target.querySelector('button');
+      const originalText = btn.textContent;
+      btn.textContent = 'Subscribed! ✓';
+      btn.disabled = true;
+      setTimeout(() => {
+        btn.textContent = originalText;
+        btn.disabled = false;
+      }, 2000);
+    }
+
+    // Reading progress
+    function updateReadingProgress() {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = (scrollTop / docHeight) * 100;
+      document.getElementById('reading-progress').style.width = `${Math.min(progress, 100)}%`;
+    }
+
+    // Event listeners
+    window.addEventListener('scroll', updateReadingProgress);
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const searchOverlay = document.getElementById('search-overlay');
+        if (!searchOverlay.classList.contains('hidden')) {
+          toggleSearch();
+        }
+      }
+    });
+
+    // Initialize
+    lucide.createIcons();
+  </script>
+ </body>
+</html>
